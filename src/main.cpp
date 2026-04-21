@@ -1,6 +1,7 @@
-#include <iostream>
+#include "RobotArm.h"
 
-int main(){
-	std::cout << "Robot arm coming online..." <<std::endl;
+int main() {
+	RobotArm arm;
+	arm.startup();
 	return 0;
 }
