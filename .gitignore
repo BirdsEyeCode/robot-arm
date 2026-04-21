@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Compiled executables
+*.out
+*.exe
+main
+
+# Object files (if you compile later with -c)
+*.o
+
+# OS junk
+.DS_Store
+Thumbs.db
